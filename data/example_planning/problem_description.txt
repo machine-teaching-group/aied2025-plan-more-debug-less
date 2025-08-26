@@ -1,0 +1,20 @@
+Fix the incorrect regex between `### FIX CODE BELOW` and `### FIX CODE ABOVE` to generate a list of names in the simple_string.
+
+
+Template code:
+```
+def names():
+    import re
+    simple_string = """Amy is 5 years old, and her sister Mary is 2 years old. 
+    Ruth and Peter, their parents, have 3 kids."""
+
+    ### FIX CODE BELOW  
+    pattern = r'[A-Za-z]?'
+    match = re.finditer(pattern, simple_string)
+    ### FIX CODE ABOVE  
+    
+    return match
+```
+
+
+Resources: You are only allowed to use the built-in Python modules (in particular, you are expected to use the `re` module). Don't use other libraries.

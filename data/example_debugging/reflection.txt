@@ -1,0 +1,1 @@
+I have the correct regex pattern so I think there is some syntax I don't understand in the function.
